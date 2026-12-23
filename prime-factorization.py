@@ -20,7 +20,8 @@ while g_int <= (n**(0.5)):
 factor_list = []
 for i in range (1,g_int+1):
     if n % i == 0:
-        factor_list.extend(i,(n/i))
+        factor_list.append(i)
+        factor_list.append(n/i)
     else:
         continue
 
