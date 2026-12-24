@@ -1,9 +1,8 @@
 #ALGORITHM for the program
 #1. Input the no. to be prime factorized
 #2. Find its prime factors
-#3. Find its prime factorization as a plain product of all the primes without any exponents
-#4. Use exponents to represent prime factorization 
-#5. Print the result in exponent form
+#3. Find its prime factorization as an exponents to renpresent prime factorization 
+#4. Print the result in exponent form
 
 #1. Input the no. to be prime factorized
 n = int(input('Enter a number to be prime factorized: '))
@@ -41,7 +40,7 @@ p_fact_list = []
 for j in range(0,no_of_elements):
     test_prime(factor_list[j],p_fact_list)
 
-#3. Find its prime factorization as a plain product of all the primes without any exponents
+#3. Find its prime factorization as an exponents to renpresent prime factorization 
 r = len(p_fact_list)
 
 dividend = n
@@ -53,4 +52,5 @@ for q in range(0,r):
         dividend /= p_fact_list[q]
     p_fact_exp = p_fact_exp + str(p_fact_list[q]) + '^' + str(count) + ' . '
 
+#4. Print the result in exponent form
 print(f"The prime factorization of {n} is {p_fact_exp}")
